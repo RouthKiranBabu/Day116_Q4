@@ -4,7 +4,7 @@ on:
 
 jobs:
         print-access-id:
-                runs-on: ubuntu-24.04
+                runs-on: ubuntu-latest
                 steps:
                         - name: print Access ID
                           run: echo "The ACCESS_ID is ${{ vars.ACCESS_ID }}"
